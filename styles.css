@@ -732,7 +732,8 @@ body.ready .hero__actions{opacity:1;transform:none;transition-delay:.52s}
   .projects{grid-template-columns:1fr}
   .links{grid-template-columns:1fr}
   .links li:last-child{border-bottom:1px solid var(--rule)}
-  .contact__mail{font-size:clamp(1.3rem,6.4vw,2rem)}
+  .contact__mail{font-size:clamp(1.06rem,4.6vw,1.5rem);gap:10px}
+  .contact__mail-arrow{width:16px;height:16px}
   .footer__in{justify-content:flex-start}
 }
 
