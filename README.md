@@ -1,6 +1,6 @@
 # Portfolio
 
-The source of my personal site: **https://abdelrahman-portfolio.vercel.app**
+The source of my personal site: **https://abdelrahman-fawzy.vercel.app**
 
 One page, hand-written HTML, CSS and a little JavaScript. No framework, no build step, no template.
 
@@ -26,6 +26,11 @@ then visit http://localhost:8000
 Drop a 16:10 image into `assets/projects/`, named after the project:
 `pharmacy.png`, `restaurant.png`, `supermarket.png`, `cashier.png`.
 The card picks it up and hides its placeholder automatically. Nothing else to change.
+
+## Deployment
+
+The site is hosted on Vercel (project `abdelrahman-portfolio`), production domain
+https://abdelrahman-fawzy.vercel.app
 
 ## Type
 
