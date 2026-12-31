@@ -650,8 +650,8 @@ body.ready .hero__actions{opacity:1;transform:none;transition-delay:.52s}
   margin-top:clamp(36px,4vw,58px);
   border-top:1px solid var(--rule);
   display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:0 clamp(16px,2vw,30px);
+  grid-template-columns:repeat(3,1fr);
+  gap:0 clamp(18px,2.4vw,34px);
 }
 @media (max-width:860px){
   .links{grid-template-columns:repeat(2,1fr)}
